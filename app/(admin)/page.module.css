@@ -1,0 +1,13 @@
+.logo{
+    width:24px;
+    height: 24px;
+    background: url("../../public/images/logo.png");
+    background-size: 100% 100%;
+    margin-right: 10px;
+    display: inline-block;
+    border-radius: 12px;
+}
+.title{
+    font-size: 24px;
+    color: #fff;
+}
